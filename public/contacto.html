@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ConFinanzas - Contacto. Conecta con nuestro equipo para asesoramiento financiero personalizado.">
+    <meta name="keywords" content="contacto, asesoramiento financiero, soporte, consultoría">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Contacto - ConFinanzas">
+    <meta property="og:description" content="Ponte en contacto con ConFinanzas para asesoramiento y soporte personalizado.">
+    <meta property="og:type" content="website">
+    
+    <title>Contacto | ConFinanzas</title>
+    
+    <style>
+        /* ===== VARIABLES CSS - SISTEMA DE DISEÑO ===== */
+        :root {
+            --primary-color: #2563eb;
+            --primary-hover: #1d4ed8;
+            --secondary-color: #f3f4f6;
+            --accent-color: #10b981;
+            --warning-color: #f59e0b;
+            --danger-color: #ef4444;
+            --text-primary: #111827;
+            --text-secondary: #6b7280;
+            --text-light: #9ca3af;
+            --background: #ffffff;
+            --background-alt: #f9fafb;
+            --border-color: #e5e7eb;
+            --spacing-unit: 1rem;
+            --max-width: 1200px;
+            --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            color: var(--text-primary);
+            background-color: var(--background);
+            line-height: 1.6;
+        }
+
+        h1, h2, h3, h4 {
+            font-weight: 700;
+            line-height: 1.3;
+            margin-bottom: 0.5rem;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            letter-spacing: -0.02em;
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 3px solid var(--primary-color);
+            padding-bottom: 0.5rem;
+        }
+
+        h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--primary-color);
+        }
+
+        p {
+            margin-bottom: 1rem;
+            color: var(--text-secondary);
+        }
+
+        a {
+            color: var(--primary-color);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        a:hover {
+            color: var(--primary-hover);
+        }
+
+        /* ===== LAYOUT GENERAL ===== */
+        .container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 2rem 1rem;
+        }
+
+        header {
+            background-color: var(--background-alt);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .header-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 1.5rem 1rem;
+            max-width: var(--max-width);
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--primary-color);
+        }
+
+        nav a {
+            margin-left: 1.5rem;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: var(--primary-hover);
+        }
+
+        main {
+            background-color: var(--background);
+        }
+
+        /* ===== SECCIÓN CONTACTO ===== */
+        .contact-section {
+            padding: 3rem 0;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            margin-top: 2rem;
+        }
+
+        .contact-info {
+            background-color: var(--background-alt);
+            padding: 2rem;
+            border-radius: 0.75rem;
+            box-shadow: var(--shadow-md);
+        }
+
+        .contact-info p {
+            margin-bottom: 0.75rem;
+        }
+
+        .info-item {
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 1.25rem;
+        }
+
+        .info-label {
+            font-weight: 600;
+            color: var(--text-primary);
+        }
+
+        .info-value {
+            color: var(--text-secondary);
+        }
+
+        /* ===== FORMULARIO ===== */
+        .contact-form {
+            background-color: var(--background);
+            padding: 2rem;
+            border-radius: 0.75rem;
+            box-shadow: var(--shadow-md);
+            border: 1px solid var(--border-color);
+        }
+
+        .form-group {
+            margin-bottom: 1.25rem;
+        }
+
+        label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: var(--text-primary);
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            padding: 0.75rem 0.75rem;
+            border-radius: 0.5rem;
+            border: 1px solid var(--border-color);
+            font-family: var(--font-sans);
+            font-size: 1rem;
+            transition: border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        input:focus,
+        textarea:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+        }
+
+        textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: #ffffff;
+            border: none;
+            border-radius: 0.5rem;
+            padding: 0.75rem 1.5rem;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.1s ease, box-shadow 0.1s ease;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .btn:hover {
+            background-color: var(--primary-hover);
+            transform: translateY(-1px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .btn:active {
+            transform: translateY(0);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .form-note {
+            font-size: 0.875rem;
+            color: var(--text-light);
+            margin-top: 0.75rem;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background-color: var(--background-alt);
+            border-top: 1px solid var(--border-color);
+            margin-top: 3rem;
+        }
+
+        .footer-content {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 1.5rem 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .footer-text {
+            font-size: 0.875rem;
+            color: var(--text-secondary);
+        }
+
+        .footer-links a {
+            margin-left: 1rem;
+            font-size: 0.875rem;
+        }
+
+        /* 1) Timing suave y consistente */
+        :root{
+        --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+        --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+        --dur-1: 140ms;
+        --dur-2: 240ms;
+        --dur-3: 420ms;
+        }
+
+        /* 2) Animación de entrada (hero/section) */
+        @keyframes fadeUp {
+        from { opacity: 0; transform: translateY(14px); }
+        to   { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes softPop {
+        from { opacity: 0; transform: scale(0.98); }
+        to   { opacity: 1; transform: scale(1); }
+        }
+
+        /* Aplica entrada a bloques principales */
+        header,
+        .contact-section,
+        .footer-content {
+        animation: fadeUp var(--dur-3) var(--ease-out) both;
+        }
+
+        /* 3) Header: efecto “glass” sutil al hacer hover */
+        header {
+        transition: background-color var(--dur-2) var(--ease-in-out),
+                    box-shadow var(--dur-2) var(--ease-in-out);
+        }
+        header:hover {
+        box-shadow: 0 10px 24px rgba(17, 24, 39, 0.08);
+        }
+
+        /* 4) Links del nav: subrayado animado */
+        nav a {
+        position: relative;
+        transition: color var(--dur-2) var(--ease-in-out);
+        }
+        nav a::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: -6px;
+        width: 100%;
+        height: 2px;
+        background: currentColor;
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: transform var(--dur-2) var(--ease-out);
+        opacity: 0.9;
+        }
+        nav a:hover::after {
+        transform: scaleX(1);
+        }
+
+        /* 5) Tarjetas (info + form): elevación con hover + foco */
+        .contact-info,
+        .contact-form {
+        transform: translateY(0);
+        transition: transform var(--dur-2) var(--ease-out),
+                    box-shadow var(--dur-2) var(--ease-out),
+                    border-color var(--dur-2) var(--ease-in-out);
+        will-change: transform, box-shadow;
+        }
+
+        .contact-info:hover,
+        .contact-form:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 18px 30px rgba(17, 24, 39, 0.12);
+        }
+
+        /* 6) Inputs: feedback suave + “shake” controlado en error */
+        input,
+        textarea,
+        select {
+        transition: border-color var(--dur-2) var(--ease-in-out),
+                    box-shadow var(--dur-2) var(--ease-in-out),
+                    transform var(--dur-1) var(--ease-in-out),
+                    background-color var(--dur-2) var(--ease-in-out);
+        }
+
+        input:hover,
+        textarea:hover,
+        select:hover {
+        border-color: rgba(37, 99, 235, 0.55);
+        }
+
+        /* 7) Botón: microinteracciones */
+        .btn {
+        transition: transform var(--dur-1) var(--ease-out),
+                    box-shadow var(--dur-2) var(--ease-out),
+                    background-color var(--dur-2) var(--ease-in-out),
+                    filter var(--dur-2) var(--ease-in-out);
+        will-change: transform;
+        }
+        .btn:hover {
+        transform: translateY(-2px);
+        filter: brightness(1.02);
+        }
+        .btn:active {
+        transform: translateY(0);
+        }
+        .btn:focus-visible {
+        outline: none;
+        box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.22), var(--shadow-md);
+        }
+
+        /* 8) Animación de “enviando” (solo CSS)
+        - En JS agregas: btn.classList.add('is-loading') y disabled=true
+        */
+        .btn.is-loading {
+        position: relative;
+        pointer-events: none;
+        opacity: 0.92;
+        }
+        .btn.is-loading::after {
+        content: "";
+        display: inline-block;
+        width: 14px;
+        height: 14px;
+        margin-left: 10px;
+        border-radius: 999px;
+        border: 2px solid rgba(255,255,255,0.55);
+        border-top-color: rgba(255,255,255,1);
+        animation: spin 700ms linear infinite;
+        vertical-align: -2px;
+        }
+        @keyframes spin { to { transform: rotate(360deg); } }
+
+        /* 9) Mensaje de estado: aparece con fade */
+        #contactStatus {
+        opacity: 0;
+        transform: translateY(6px);
+        transition: opacity var(--dur-2) var(--ease-out),
+                    transform var(--dur-2) var(--ease-out);
+        }
+        #contactStatus.is-visible {
+        opacity: 1;
+        transform: translateY(0);
+        }
+
+        /* 10) Accesibilidad: reduce motion
+        Desactiva animaciones si el usuario lo pide. [web:132][web:133]
+        */
+        @media (prefers-reduced-motion: reduce) {
+        * {
+            animation: none !important;
+            transition-duration: 0.01ms !important;
+            scroll-behavior: auto !important;
+        }
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 768px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            nav a {
+                margin-left: 1rem;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            h2 {
+                font-size: 1.75rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header>
+        <div class="header-content">
+            <div class="logo">ConFinanzas</div>
+            <nav>
+                <a href="index.html">Inicio</a>
+                <a href="blog.html">Blog</a>
+                <a href="nosotros.html">Nosotros</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== MAIN ===== -->
+<main>
+  <section class="contact-section">
+    <div class="container">
+      <h1>Contacto</h1>
+      <p>¿Tienes dudas, necesitas asesoramiento o quieres trabajar con nosotros? Escríbenos y nuestro equipo te responderá a la brevedad.</p>
+
+      <div class="contact-grid">
+        <!-- Información -->
+        <div class="contact-info">
+          <h3>Información de contacto</h3>
+
+          <div class="info-item">
+            <span class="info-label">Correo electrónico</span>
+            <span class="info-value">contacto@confinanzas.cl</span>
+          </div>
+
+          <div class="info-item">
+            <span class="info-label">Teléfono</span>
+            <span class="info-value">+56 9 1234 5678</span>
+          </div>
+
+          <div class="info-item">
+            <span class="info-label">Horario de atención</span>
+            <span class="info-value">Lunes a Viernes, 9:00 - 18:00</span>
+          </div>
+
+          <div class="info-item">
+            <span class="info-label">Dirección</span>
+            <span class="info-value">Santiago, Chile</span>
+          </div>
+        </div>
+
+        <!-- Formulario conectado al backend -->
+        <div class="contact-form">
+          <h3>Envíanos un mensaje</h3>
+
+          <form id="contactForm">
+            <div class="form-group">
+              <label>Nombre</label>
+              <input type="text" name="nombre" placeholder="Tu nombre" required>
+            </div>
+
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" name="email" placeholder="tu@email.com" required>
+            </div>
+
+            <div class="form-group">
+              <label>Asunto</label>
+              <input type="text" name="asunto" placeholder="Motivo de tu contacto" required>
+            </div>
+
+            <div class="form-group">
+              <label>Tipo de consulta</label>
+              <select name="tipoConsulta" required style="width:100%; padding:0.75rem; border-radius:0.5rem; border:1px solid var(--border-color);">
+                <option value="general">Consulta general</option>
+                <option value="soporte">Soporte</option>
+                <option value="afiliados">Afiliados</option>
+                <option value="consultoría">Consultoría</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label>Mensaje</label>
+              <textarea name="mensaje" placeholder="Cuéntanos en detalle..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn">Enviar</button>
+            <p class="form-note">Responderemos en un plazo máximo de 24 horas hábiles.</p>
+            <p id="contactStatus" style="margin-top:1rem;"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="footer-content">
+            <p class="footer-text">© 2026 ConFinanzas. Todos los derechos reservados.</p>
+            <div class="footer-links">
+                <a href="privacidad.html">Política de privacidad</a>
+                <a href="terminos.html">Términos y condiciones</a>
+            </div>
+        </div>
+    </footer>
+    <script>
+    const form = document.getElementById('contactForm');
+    const statusEl = document.getElementById('contactStatus');
+    const btn = form.querySelector('button[type="submit"]');
+
+    btn.classList.add('is-loading');
+    btn.disabled = true;
+    btn.classList.remove('is-loading');
+    btn.disabled = false;
+    statusEl.classList.add('is-visible');
+
+    form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+
+        const formData = new FormData(form);
+        const data = Object.fromEntries(formData.entries());
+
+        statusEl.textContent = 'Enviando...';
+
+        try {
+        const res = await fetch('/api/contacto', {
+            method: 'POST',
+            headers: {
+            'Content-Type': 'application/json'
+            },
+            body: JSON.stringify(data)
+        });
+
+        const json = await res.json();
+
+        if (json.ok) {
+            statusEl.textContent = json.mensaje || 'Mensaje enviado con éxito';
+            form.reset();
+        } else {
+            statusEl.textContent = json.mensaje || 'Hubo un problema al enviar el mensaje';
+        }
+        } catch (err) {
+        console.error(err);
+        statusEl.textContent = 'Error de conexión con el servidor';
+        }
+    });
+    </script>
+
+
+</body>
+</html>

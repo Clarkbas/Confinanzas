@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ConFinanzas - Nosotros. Conoce nuestra misión, visión, valores y al equipo que impulsa tu bienestar financiero.">
+    <meta name="keywords" content="nosotros, equipo financiero, misión, visión, valores, asesoría financiera">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Nosotros - ConFinanzas">
+    <meta property="og:description" content="Descubre quiénes somos, nuestra historia y cómo ayudamos a las personas a tomar mejores decisiones financieras.">
+    <meta property="og:type" content="website">
+    
+    <title>Nosotros | ConFinanzas</title>
+
+    <style>
+        /* ===== VARIABLES CSS ===== */
+        :root {
+            --primary-color: #2563eb;
+            --primary-hover: #1d4ed8;
+            --secondary-color: #f3f4f6;
+            --accent-color: #10b981;
+            --warning-color: #f59e0b;
+            --danger-color: #ef4444;
+            --text-primary: #111827;
+            --text-secondary: #6b7280;
+            --text-light: #9ca3af;
+            --background: #ffffff;
+            --background-alt: #f9fafb;
+            --border-color: #e5e7eb;
+            --spacing-unit: 1rem;
+            --max-width: 1200px;
+            --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            color: var(--text-primary);
+            background-color: var(--background);
+            line-height: 1.6;
+        }
+
+        h1, h2, h3, h4 {
+            font-weight: 700;
+            line-height: 1.3;
+            margin-bottom: 0.5rem;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            letter-spacing: -0.02em;
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 3px solid var(--primary-color);
+            padding-bottom: 0.5rem;
+        }
+
+        h3 {
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+            color: var(--primary-color);
+        }
+
+        p {
+            margin-bottom: 1rem;
+            color: var(--text-secondary);
+        }
+
+        a {
+            color: var(--primary-color);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        a:hover {
+            color: var(--primary-hover);
+        }
+
+        /* ===== HEADER ===== */
+        header {
+            background-color: var(--background-alt);
+            box-shadow: var(--shadow-sm);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background-color: var(--background);
+        }
+
+        .header-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 1.5rem 1rem;
+            max-width: var(--max-width);
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--primary-color);
+        }
+
+        nav a {
+            margin-left: 2rem;
+            color: var(--text-primary);
+            font-size: 0.95rem;
+        }
+
+        nav a:hover {
+            color: var(--primary-color);
+        }
+
+        .breadcrumb {
+            font-size: 0.875rem;
+            color: var(--text-light);
+            margin-bottom: 2rem;
+        }
+
+        .breadcrumb a {
+            color: var(--primary-color);
+        }
+
+        /* ===== HERO ===== */
+        .hero {
+            background: linear-gradient(135deg, #2563eb, #10b981);
+            color: white;
+            padding: 4rem 1rem;
+            text-align: center;
+        }
+
+        .hero h1 {
+            color: white;
+        }
+
+        .hero p {
+            color: #e5e7eb;
+            max-width: 720px;
+            margin: 1rem auto 0;
+            font-size: 1.1rem;
+        }
+
+        /* ===== SECCIONES ===== */
+        .section {
+            padding: 4rem 1rem;
+        }
+
+        .container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .card {
+            background-color: var(--background);
+            padding: 2rem;
+            border-radius: 1rem;
+            box-shadow: var(--shadow-md);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        /* ===== VALORES ===== */
+        .value-icon {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        /* ===== CONTADORES ===== */
+        .stats {
+            background-color: var(--background-alt);
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+            text-align: center;
+            margin-top: 2rem;
+        }
+
+        .stat-number {
+            font-size: 2.2rem;
+            font-weight: 800;
+            color: var(--primary-color);
+        }
+
+        .stat-label {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        /* ===== EQUIPO ===== */
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .team-card {
+            background-color: var(--background);
+            border-radius: 1rem;
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .team-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .team-photo {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            background-color: #e5e7eb;
+        }
+
+        .team-content {
+            padding: 1.5rem;
+        }
+
+        .team-name {
+            font-weight: 700;
+            margin-bottom: 0.25rem;
+        }
+
+        .team-role {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            margin-bottom: 0.75rem;
+        }
+
+        /* ===== TIMELINE ===== */
+        .timeline {
+            position: relative;
+            margin-top: 3rem;
+            padding-left: 2rem;
+        }
+
+        .timeline::before {
+            content: "";
+            position: absolute;
+            left: 0.75rem;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background-color: var(--primary-color);
+            border-radius: 2px;
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 2rem;
+            padding-left: 2rem;
+        }
+
+        .timeline-item::before {
+            content: "";
+            position: absolute;
+            left: -0.1rem;
+            top: 0.3rem;
+            width: 14px;
+            height: 14px;
+            background-color: white;
+            border: 3px solid var(--primary-color);
+            border-radius: 50%;
+        }
+
+        /* ===== CTA ===== */
+        .cta {
+            background: linear-gradient(135deg, #2563eb, #10b981);
+            color: white;
+            text-align: center;
+        }
+
+        .cta h2 {
+            border: none;
+            color: white;
+        }
+
+        .cta p {
+            color: #e5e7eb;
+        }
+
+        .cta .btn {
+            margin-top: 1.5rem;
+        }
+
+        /* ===== BOTONES ===== */
+        .btn {
+            display: inline-block;
+            background-color: white;
+            color: var(--primary-color);
+            border: none;
+            border-radius: 0.5rem;
+            padding: 0.75rem 1.5rem;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.1s ease, box-shadow 0.1s ease;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .btn:hover {
+            background-color: #e5e7eb;
+            transform: translateY(-1px);
+            box-shadow: var(--shadow-md);
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background-color: var(--background-alt);
+            border-top: 1px solid var(--border-color);
+            margin-top: 3rem;
+        }
+
+        .footer-content {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 1.5rem 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .footer-text {
+            font-size: 0.875rem;
+            color: var(--text-secondary);
+        }
+
+        .footer-links a {
+            margin-left: 1rem;
+            font-size: 0.875rem;
+        }
+
+        /* 1) Timing suave y consistente */
+        :root{
+        --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+        --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+        --dur-1: 140ms;
+        --dur-2: 240ms;
+        --dur-3: 420ms;
+        }
+
+        /* 2) Animación de entrada (hero/section) */
+        @keyframes fadeUp {
+        from { opacity: 0; transform: translateY(14px); }
+        to   { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes softPop {
+        from { opacity: 0; transform: scale(0.98); }
+        to   { opacity: 1; transform: scale(1); }
+        }
+
+        /* Aplica entrada a bloques principales */
+        header,
+        .contact-section,
+        .footer-content {
+        animation: fadeUp var(--dur-3) var(--ease-out) both;
+        }
+
+        /* 3) Header: efecto “glass” sutil al hacer hover */
+        header {
+        transition: background-color var(--dur-2) var(--ease-in-out),
+                    box-shadow var(--dur-2) var(--ease-in-out);
+        }
+        header:hover {
+        box-shadow: 0 10px 24px rgba(17, 24, 39, 0.08);
+        }
+
+        /* 4) Links del nav: subrayado animado */
+        nav a {
+        position: relative;
+        transition: color var(--dur-2) var(--ease-in-out);
+        }
+        nav a::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: -6px;
+        width: 100%;
+        height: 2px;
+        background: currentColor;
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: transform var(--dur-2) var(--ease-out);
+        opacity: 0.9;
+        }
+        nav a:hover::after {
+        transform: scaleX(1);
+        }
+
+                /* 5) Tarjetas (info + form): elevación con hover + foco */
+        .contact-info,
+        .contact-form {
+        transform: translateY(0);
+        transition: transform var(--dur-2) var(--ease-out),
+                    box-shadow var(--dur-2) var(--ease-out),
+                    border-color var(--dur-2) var(--ease-in-out);
+        will-change: transform, box-shadow;
+        }
+
+        .contact-info:hover,
+        .contact-form:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 18px 30px rgba(17, 24, 39, 0.12);
+        }
+
+        /* 6) Inputs: feedback suave + “shake” controlado en error */
+        input,
+        textarea,
+        select {
+        transition: border-color var(--dur-2) var(--ease-in-out),
+                    box-shadow var(--dur-2) var(--ease-in-out),
+                    transform var(--dur-1) var(--ease-in-out),
+                    background-color var(--dur-2) var(--ease-in-out);
+        }
+
+        input:hover,
+        textarea:hover,
+        select:hover {
+        border-color: rgba(37, 99, 235, 0.55);
+        }
+
+        /* 7) Botón: microinteracciones */
+        .btn {
+        transition: transform var(--dur-1) var(--ease-out),
+                    box-shadow var(--dur-2) var(--ease-out),
+                    background-color var(--dur-2) var(--ease-in-out),
+                    filter var(--dur-2) var(--ease-in-out);
+        will-change: transform;
+        }
+        .btn:hover {
+        transform: translateY(-2px);
+        filter: brightness(1.02);
+        }
+        .btn:active {
+        transform: translateY(0);
+        }
+        .btn:focus-visible {
+        outline: none;
+        box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.22), var(--shadow-md);
+        }
+
+        /* 8) Animación de “enviando” (solo CSS)
+        - En JS agregas: btn.classList.add('is-loading') y disabled=true
+        */
+        .btn.is-loading {
+        position: relative;
+        pointer-events: none;
+        opacity: 0.92;
+        }
+        .btn.is-loading::after {
+        content: "";
+        display: inline-block;
+        width: 14px;
+        height: 14px;
+        margin-left: 10px;
+        border-radius: 999px;
+        border: 2px solid rgba(255,255,255,0.55);
+        border-top-color: rgba(255,255,255,1);
+        animation: spin 700ms linear infinite;
+        vertical-align: -2px;
+        }
+        @keyframes spin { to { transform: rotate(360deg); } }
+
+        /* 9) Mensaje de estado: aparece con fade */
+        #contactStatus {
+        opacity: 0;
+        transform: translateY(6px);
+        transition: opacity var(--dur-2) var(--ease-out),
+                    transform var(--dur-2) var(--ease-out);
+        }
+        #contactStatus.is-visible {
+        opacity: 1;
+        transform: translateY(0);
+        }
+
+        /* 10) Accesibilidad: reduce motion
+        Desactiva animaciones si el usuario lo pide. [web:132][web:133]
+        */
+        @media (prefers-reduced-motion: reduce) {
+        * {
+            animation: none !important;
+            transition-duration: 0.01ms !important;
+            scroll-behavior: auto !important;
+        }
+        }
+
+                /* ===== RESPONSIVE ===== */
+        @media (max-width: 768px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            nav a {
+                margin-left: 1rem;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            h2 {
+                font-size: 1.75rem;
+            }
+        }
+        /* ===== ANIMACIONES ===== */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 1024px) {
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .team-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            nav a {
+                margin-left: 1rem;
+            }
+
+            .grid-3 {
+                grid-template-columns: 1fr;
+            }
+
+            .team-grid {
+                grid-template-columns: 1fr;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            h2 {
+                font-size: 1.75rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header>
+        <div class="header-content">
+            <div class="logo">ConFinanzas</div>
+            <nav>
+                <a href="index.html">Inicio</a>
+                <a href="servicios.html">Servicios</a>
+                <a href="nosotros.html">Nosotros</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+        <h1>Quiénes somos</h1>
+        <p>En ConFinanzas trabajamos para empoderarte con conocimiento, herramientas y estrategias que transforman tu relación con el dinero.</p>
+    </section>
+
+    <!-- ===== MISIÓN, VISIÓN, VALORES ===== -->
+    <section class="section">
+        <div class="container reveal">
+            <h2>Nuestra esencia</h2>
+            <div class="grid-3">
+                <div class="card">
+                    <div class="value-icon">🎯</div>
+                    <h3>Misión</h3>
+                    <p>Brindar asesoría financiera clara, ética y personalizada que permita a las personas tomar decisiones informadas y alcanzar estabilidad económica.</p>
+                </div>
+                <div class="card">
+                    <div class="value-icon">🚀</div>
+                    <h3>Visión</h3>
+                    <p>Ser la plataforma de referencia en educación y consultoría financiera en Chile, impulsando bienestar y crecimiento sostenible.</p>
+                </div>
+                <div class="card">
+                    <div class="value-icon">💎</div>
+                    <h3>Valores</h3>
+                    <p>Transparencia, compromiso, educación, innovación y responsabilidad social guían cada una de nuestras acciones.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ESTADÍSTICAS ===== -->
+    <section class="section stats">
+        <div class="container reveal">
+            <h2>Impacto en números</h2>
+            <div class="stats-grid">
+                <div>
+                    <div class="stat-number" data-target="1500">0</div>
+                    <div class="stat-label">Clientes asesorados</div>
+                </div>
+                <div>
+                    <div class="stat-number" data-target="98">0</div>
+                    <div class="stat-label">% de satisfacción</div>
+                </div>
+                <div>
+                    <div class="stat-number" data-target="12">0</div>
+                    <div class="stat-label">Años de experiencia</div>
+                </div>
+                <div>
+                    <div class="stat-number" data-target="320">0</div>
+                    <div class="stat-label">Planes financieros creados</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== EQUIPO ===== -->
+    <section class="section">
+        <div class="container reveal">
+            <h2>Nuestro equipo</h2>
+            <div class="team-grid">
+                <div class="team-card">
+                    <img src="https://via.placeholder.com/400x300" alt="Foto del equipo" class="team-photo">
+                    <div class="team-content">
+                        <div class="team-name">María González</div>
+                        <div class="team-role">Directora Financiera</div>
+                        <p>Especialista en planificación financiera con más de 10 años de experiencia en banca y asesoría personal.</p>
+                    </div>
+                </div>
+
+                <div class="team-card">
+                    <img src="https://via.placeholder.com/400x300" alt="Foto del equipo" class="team-photo">
+                    <div class="team-content">
+                        <div class="team-name">Carlos Pérez</div>
+                        <div class="team-role">Consultor de Inversiones</div>
+                        <p>Experto en portafolios, mercados y estrategias de inversión adaptadas a cada perfil de riesgo.</p>
+                    </div>
+                </div>
+
+                <div class="team-card">
+                    <img src="https://via.placeholder.com/400x300" alt="Foto del equipo" class="team-photo">
+                    <div class="team-content">
+                        <div class="team-name">Valentina Rojas</div>
+                        <div class="team-role">Asesora de Finanzas Personales</div>
+                        <p>Apasionada por la educación financiera y el acompañamiento en procesos de cambio económico.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== HISTORIA / TIMELINE ===== -->
+    <section class="section">
+        <div class="container reveal">
+            <h2>Nuestra historia</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <h4>2013 - Fundación</h4>
+                    <p>Nace ConFinanzas con el propósito de democratizar el acceso a la educación financiera en Chile.</p>
+                </div>
+                <div class="timeline-item">
+                    <h4>2016 - Expansión</h4>
+                    <p>Ampliamos nuestros servicios a consultoría empresarial y programas de formación online.</p>
+                </div>
+                <div class="timeline-item">
+                    <h4>2020 - Transformación digital</h4>
+                    <p>Lanzamos nuestra plataforma digital y servicios de asesoría remota.</p>
+                </div>
+                <div class="timeline-item">
+                    <h4>2024 - Consolidación</h4>
+                    <p>Superamos los 1.500 clientes y fortalecimos alianzas estratégicas a nivel nacional.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="section cta">
+        <div class="container reveal">
+            <h2>¿Listo para transformar tus finanzas?</h2>
+            <p>Contáctanos hoy y comienza a construir un futuro financiero más sólido y consciente.</p>
+            <a href="contacto.html" class="btn">Hablar con un asesor</a>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="footer-content">
+            <p class="footer-text">© 2026 ConFinanzas. Todos los derechos reservados.</p>
+            <div class="footer-links">
+                <a href="privacidad.html">Política de privacidad</a>
+                <a href="terminos.html">Términos y condiciones</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== JAVASCRIPT ===== -->
+    <script>
+        // Animación reveal al hacer scroll
+        const reveals = document.querySelectorAll(".reveal");
+
+        function revealOnScroll() {
+            const windowHeight = window.innerHeight;
+            const revealPoint = 100;
+
+            reveals.forEach(el => {
+                const elementTop = el.getBoundingClientRect().top;
+
+                if (elementTop < windowHeight - revealPoint) {
+                    el.classList.add("active");
+                }
+            });
+        }
+
+        window.addEventListener("scroll", revealOnScroll);
+        window.addEventListener("load", revealOnScroll);
+
+        // Contadores animados
+        const counters = document.querySelectorAll(".stat-number");
+        let countersStarted = false;
+
+        function startCounters() {
+            if (countersStarted) return;
+
+            const statsSection = document.querySelector(".stats");
+            const statsTop = statsSection.getBoundingClientRect().top;
+            const windowHeight = window.innerHeight;
+
+            if (statsTop < windowHeight - 100) {
+                countersStarted = true;
+
+                counters.forEach(counter => {
+                    const target = +counter.getAttribute("data-target");
+                    const duration = 2000;
+                    const increment = target / (duration / 16);
+
+                    let current = 0;
+
+                    const updateCounter = () => {
+                        current += increment;
+                        if (current < target) {
+                            counter.textContent = Math.floor(current);
+                            requestAnimationFrame(updateCounter);
+                        } else {
+                            counter.textContent = target;
+                        }
+                    };
+
+                    updateCounter();
+                });
+            }
+        }
+
+        window.addEventListener("scroll", startCounters);
+        window.addEventListener("load", startCounters);
+    </script>
+
+</body>
+</html>
